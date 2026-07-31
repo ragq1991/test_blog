@@ -13,16 +13,14 @@ class Database
     {
         if (self::$instance === null) {
             $config = require __DIR__ . '/../config/config.php';
-            $db = $config['db'];
-
+            $dbConfig = $config['db'];
             $dsn = sprintf(
                 'mysql:host=%s;dbname=%s;charset=%s',
-                $db['host'],
-                $db['name'],
-                $db['charset']
+                $dbConfig['host'],
+                $dbConfig['dbname'],
+                $dbConfig['charset']
             );
-
-            self::$instance = new PDO($dsn, $db['user'], $db['pass'], [
+            self::$instance = new PDO($dsn, $dbConfig['user'], $dbConfig['pass'], [
                 PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
                 PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
                 PDO::ATTR_EMULATE_PREPARES => false,
