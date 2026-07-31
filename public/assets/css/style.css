@@ -1,0 +1,18 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Arial, sans-serif; line-height: 1.5; }
+.container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+
+.site-header { background: #2B5465; color: white; padding: 20px 0; }
+.site-header .logo { color: white; font-weight: bold; font-size: 20px; }
+.site-footer { text-align: left; background: #2B5465; color: white; margin-top: 60px; padding: 20px 0; }
+
+.category-block {}
+.category-block__header {}
+
+.article-grid {}
+.article-card {}
+.article-date {}
+.article-desc {}
+
+.view-all {}
+.continue-reading {}
