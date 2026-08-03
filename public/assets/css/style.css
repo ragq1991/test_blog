@@ -1,18 +1,133 @@
-* { box-sizing: border-box; margin: 0; padding: 0; }
-body { font-family: Arial, sans-serif; line-height: 1.5; }
-.container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
 
-.site-header { background: #2B5465; color: white; padding: 20px 0; }
-.site-header .logo { color: white; font-weight: bold; font-size: 20px; }
-.site-footer { text-align: left; background: #2B5465; color: white; margin-top: 60px; padding: 20px 0; }
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
 
-.category-block {}
-.category-block__header {}
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
 
-.article-grid {}
-.article-card {}
-.article-date {}
-.article-desc {}
+.site-header, .site-footer {
+    background: #2B5465;
+    color: #fff;
+    padding: 20px 0;
+}
 
-.view-all {}
-.continue-reading {}
+.site-header .logo {
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.site-footer {
+    text-align: center;
+    margin-top: 60px;
+}
+
+.category-block {
+    margin: 50px 0;
+}
+
+.category-block__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 20px;
+}
+
+.category-block__header h2 {
+    text-transform: uppercase;
+    font-size: 16px;
+}
+
+.view-all {
+    font-size: 13px;
+}
+
+.article-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.article-card img {
+    width: 100%;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+}
+
+.article-card h3 {
+    margin-top: 15px;
+    font-size: 16px;
+}
+
+.article-card h3 a {
+    color: #222;
+    text-decoration: none;
+}
+
+.article-date {
+    font-size: 12px;
+    color: #888;
+    margin: 8px 0;
+}
+
+.article-desc {
+    font-size: 14px;
+    color: #555;
+}
+
+.continue-reading {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+.sort-controls {
+    margin: 20px 0;
+}
+
+.sort-controls a {
+    margin-right: 10px;
+}
+
+.sort-controls a.active {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.pagination {
+    display: flex;
+    gap: 10px;
+    margin: 30px 0;
+}
+
+.pagination a.active {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.article-full__image {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    margin: 20px 0;
+}
+
+.article-meta {
+    color: #888;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.similar-articles {
+    margin-top: 60px;
+}
